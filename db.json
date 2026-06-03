@@ -1,0 +1,522 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "priyadarshini090805@gmail.com",
+      "name": "Priyadarshini",
+      "role": "ADMIN",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+      "permissions": [
+        "all"
+      ]
+    },
+    {
+      "id": "user-manager",
+      "email": "manager@hanexis.com",
+      "name": "Alex Reed",
+      "role": "OUTREACH_MANAGER",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+      "permissions": [
+        "leads:read",
+        "leads:write",
+        "outreach:approve",
+        "workflows:write"
+      ]
+    },
+    {
+      "id": "user-sales",
+      "email": "sales@hanexis.com",
+      "name": "Sarah Jenkins",
+      "role": "SALES_REP",
+      "avatarUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80",
+      "permissions": [
+        "leads:read",
+        "leads:write",
+        "outreach:view"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    },
+    {
+      "id": "user-test-idx",
+      "email": "test.auth@hanexis.com",
+      "name": "Outbound Champion",
+      "role": "SALES_REP",
+      "avatarUrl": "",
+      "permissions": [
+        "leads:read"
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-1",
+      "firstName": "Marcus",
+      "lastName": "Sterling",
+      "email": "m.sterling@novacore.io",
+      "phone": "+1-555-0192",
+      "company": "Novacore Technologies",
+      "title": "VP of Business Development",
+      "industry": "Enterprise software",
+      "tags": [
+        "High-Value",
+        "Tech-SaaS"
+      ],
+      "status": "Assigned",
+      "notes": [
+        "Met Marcus during the TechVanguard Summit online. Interested in scaling lead funnels."
+      ],
+      "createdAt": "2026-05-31T06:11:01.642Z"
+    },
+    {
+      "id": "lead-2",
+      "firstName": "Emilie",
+      "lastName": "Laurent",
+      "email": "emilie.l@vanguard-retail.fr",
+      "phone": "+33-6-5555-2311",
+      "company": "Vanguard Retail Group",
+      "title": "Director of Digital Strategy",
+      "industry": "E-Commerce & Retail",
+      "tags": [
+        "European-Market",
+        "Digital-Transformation"
+      ],
+      "status": "Assigned",
+      "assignedTo": "user-sales",
+      "notes": [
+        "Lead imported via sales navigator list.",
+        "Assigned to Sarah for localized outreach."
+      ],
+      "createdAt": "2026-06-01T06:11:01.642Z"
+    },
+    {
+      "id": "lead-3",
+      "firstName": "Hassan",
+      "lastName": "Al-Farsi",
+      "email": "h.farsi@apexenergy.co",
+      "company": "Apex Sustainable Energy",
+      "title": "Chief Information Officer",
+      "industry": "Renewable Energy",
+      "tags": [
+        "Enterprise",
+        "GreenTech"
+      ],
+      "status": "Contacted",
+      "assignedTo": "user-manager",
+      "notes": [
+        "Initial LinkedIn connection invitation approved & sent.",
+        "Awaiting connection validation."
+      ],
+      "createdAt": "2026-05-29T06:11:01.642Z"
+    },
+    {
+      "id": "lead-4",
+      "firstName": "Claire",
+      "lastName": "Zhang",
+      "email": "czhang@synthetix.com",
+      "phone": "+1-312-555-9018",
+      "company": "Synthetix Automations",
+      "title": "Founder & CEO",
+      "industry": "Artificial Intelligence",
+      "tags": [
+        "High-Response",
+        "AI-Startup"
+      ],
+      "status": "Qualified",
+      "assignedTo": "user-sales",
+      "notes": [
+        "Very responsive founder. Responded nicely to the pitch draft about efficiency optimization.",
+        "Moving to scheduled proposal call."
+      ],
+      "createdAt": "2026-05-24T06:11:01.642Z"
+    },
+    {
+      "id": "lead-5",
+      "firstName": "Devon",
+      "lastName": "Kemp",
+      "email": "devon@kemp-logistics.com",
+      "company": "Kemp Global Logistics",
+      "title": "Head of Procurement",
+      "industry": "Supply Chain & Logistics",
+      "tags": [
+        "Cold-Lead"
+      ],
+      "status": "New",
+      "notes": [
+        "Discovered during cold scanning. Enterprise size: 500+ employees."
+      ],
+      "createdAt": "2026-06-03T06:11:01.642Z"
+    }
+  ],
+  "activityHistory": [
+    {
+      "id": "act-jc2mzurav",
+      "leadId": "lead-1",
+      "userId": "system",
+      "userName": "Sequence Engine",
+      "action": "Enrolled in Workflow",
+      "details": "Lead enrolled in outreach workflow: 'SaaS Enterprise Outbound Sequencer'.",
+      "timestamp": "2026-06-03T10:15:30.897Z"
+    },
+    {
+      "id": "act-q1ah616cf",
+      "leadId": "lead-1",
+      "userId": "system",
+      "userName": "Sequence Engine",
+      "action": "Enrolled in Workflow",
+      "details": "Lead enrolled in outreach workflow: 'SaaS Enterprise Outbound Sequencer'.",
+      "timestamp": "2026-06-03T10:12:57.325Z"
+    },
+    {
+      "id": "act-morzwuwew",
+      "leadId": "lead-1",
+      "userId": "system",
+      "userName": "Sequence Engine",
+      "action": "Enrolled in Workflow",
+      "details": "Lead enrolled in outreach workflow: 'SaaS Enterprise Outbound Sequencer'.",
+      "timestamp": "2026-06-03T07:06:38.538Z"
+    },
+    {
+      "id": "act-1",
+      "leadId": "lead-4",
+      "userId": "user-sales",
+      "userName": "Sarah Jenkins",
+      "action": "Lead Created",
+      "details": "Lead created via standard manual entry",
+      "timestamp": "2026-05-24T06:11:01.644Z"
+    },
+    {
+      "id": "act-2",
+      "leadId": "lead-4",
+      "userId": "user-sales",
+      "userName": "Sarah Jenkins",
+      "action": "AI Draft Generated",
+      "details": "Generated first touch LinkedIn pitch using standard model context",
+      "timestamp": "2026-05-25T06:11:01.644Z"
+    },
+    {
+      "id": "act-3",
+      "leadId": "lead-4",
+      "userId": "user-manager",
+      "userName": "Alex Reed",
+      "action": "Message Dispatched",
+      "details": "Approved customized standard SaaS introductory connection invitation.",
+      "timestamp": "2026-05-26T06:11:01.644Z"
+    }
+  ],
+  "aiHistory": [],
+  "prompts": [
+    {
+      "id": "prompt-1",
+      "title": "LinkedIn Connection Invitation",
+      "description": "Brief, high-impact introductory note tailored to their profile and corporate milestones.",
+      "template": "Hey {firstName},\n\nI admired your work in the {industry} sector at {company}. Your role as {title} seems highly aligned with some new technical intelligence transformations we've implemented recently. Would love to connect and trade notes.\n\nBest,\n{senderName}",
+      "type": "connection",
+      "systemInstructions": "You are an elite, humble outbound outreach specialist. Generate standard connection messages. Strictly keep it under 300 characters. Never sound pitchy or sales-y, maintain genuine peer-to-peer curiosity."
+    },
+    {
+      "id": "prompt-2",
+      "title": "Cold Email Pitch: Value Hypothesis",
+      "description": "A professional cold pitch focusing on solving a specific industry problem with an ROI hypothesis.",
+      "template": "Subject: Value hypotheses for {company}\n\nHi {firstName},\n\nI have been tracking {company} and noticed your focus on scaling operations in {industry}. Usually, {title}s face constraints optimizing customer pipelines, leading to critical leaks.\n\nWe helped peer companies speed up conversions by 31% using automated intelligence. Here is what we hypothesized for {company} specifically: [Custom AI Value Idea].\n\nAre you open to a brief 7-minute exchange next Tuesday at 10 AM EST?\n\nCheers,\n{senderName}",
+      "type": "pitch",
+      "systemInstructions": "Be hyper-specific, direct, and authoritative yet respectful. Do not use generic corporate jargon like 'cutting-edge' or 'revolutionize'. Focus on real metrics."
+    },
+    {
+      "id": "prompt-3",
+      "title": "Follow-Up: Content Resource Share",
+      "description": "Gentle follow-up value-add sharing a relevant whitepaper or study to build credibility.",
+      "template": "Hi {firstName},\n\nQuickly following up because I saw {company} recently expanded its operations. Thought this recent industry research brief about resource scheduling scaling limits in the {industry} industry would prove helpful for your team.\n\nNo pitch today – just wanted to provide some real insight.\n\nLink: hanexis.com/resources/scaling-efficiency-2026\n\nBest,\n{senderName}",
+      "type": "followup",
+      "systemInstructions": "Zero-pressure follow-up. Focus on relationship building and providing genuine value without begging for a meeting."
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf-1",
+      "name": "SaaS Enterprise Outbound Sequencer",
+      "description": "Multichannel outreach flow targeting Enterprise buyers with highly personalized ROI assessments.",
+      "isActive": true,
+      "steps": [
+        {
+          "id": "step-1-1",
+          "type": "send_connection",
+          "delayDays": 0,
+          "templateId": "prompt-1"
+        },
+        {
+          "id": "step-1-2",
+          "type": "wait_delay",
+          "delayDays": 2
+        },
+        {
+          "id": "step-1-3",
+          "type": "send_email",
+          "delayDays": 0,
+          "subject": "Optimizing outreach efficiency at {company}",
+          "templateId": "prompt-2"
+        },
+        {
+          "id": "step-1-4",
+          "type": "wait_delay",
+          "delayDays": 5
+        },
+        {
+          "id": "step-1-5",
+          "type": "send_email",
+          "delayDays": 0,
+          "subject": "Helpful insights for {title}s at {company}",
+          "templateId": "prompt-3"
+        }
+      ],
+      "createdAt": "2026-05-19T06:11:01.642Z",
+      "convertedCount": 3,
+      "activeLeadsCount": 5
+    }
+  ],
+  "approvals": [
+    {
+      "id": "app-1",
+      "leadId": "lead-2",
+      "leadName": "Emilie Laurent",
+      "leadCompany": "Vanguard Retail Group",
+      "leadEmail": "emilie.l@vanguard-retail.fr",
+      "leadTitle": "Director of Digital Strategy",
+      "workflowId": "wf-1",
+      "workflowName": "SaaS Enterprise Outbound Sequencer",
+      "stepId": "step-1-1",
+      "stepIndex": 0,
+      "type": "connection",
+      "draftText": "Hi Emilie,\n\nI was impressed to see your background managing Digital Strategy at Vanguard Retail Group. I've been researching optimizations in E-Commerce & Retail workflows, especially in France. Would love to connect and keep in touch.\n\nBest,\nSarah Jenkins",
+      "orgDraftText": "Hi Emilie,\n\nI was impressed to see your background managing Digital Strategy at Vanguard Retail Group. I've been researching optimizations in E-Commerce & Retail workflows, especially in France. Would love to connect and keep in touch.\n\nBest,\nSarah Jenkins",
+      "status": "pending",
+      "createdAt": "2026-06-03T04:11:01.644Z"
+    }
+  ],
+  "queueTasks": [
+    {
+      "id": "task-1",
+      "leadId": "lead-2",
+      "leadName": "Emilie Laurent",
+      "leadCompany": "Vanguard Retail Group",
+      "workflowId": "wf-1",
+      "stepIndex": 1,
+      "scheduledTime": "2026-06-05T06:11:01.644Z",
+      "status": "scheduled",
+      "attemptCount": 0
+    },
+    {
+      "id": "task-2",
+      "leadId": "lead-5",
+      "leadName": "Devon Kemp",
+      "leadCompany": "Kemp Global Logistics",
+      "workflowId": "wf-1",
+      "stepIndex": 2,
+      "scheduledTime": "2026-06-03T02:11:01.644Z",
+      "status": "failed",
+      "failureReason": "SMTP TLS Handshake Connection Timeout: DNS Resolve Error.",
+      "attemptCount": 3
+    },
+    {
+      "leadId": "lead-1",
+      "leadName": "Lead",
+      "leadCompany": "Company",
+      "workflowId": "wf-1",
+      "stepIndex": 0,
+      "scheduledTime": "2026-06-03T07:06:39.538Z",
+      "status": "processing",
+      "id": "task-q02tr9j5h",
+      "attemptCount": 0
+    },
+    {
+      "leadId": "lead-1",
+      "leadName": "Lead",
+      "leadCompany": "Company",
+      "workflowId": "wf-1",
+      "stepIndex": 0,
+      "scheduledTime": "2026-06-03T10:12:58.354Z",
+      "status": "scheduled",
+      "id": "task-f5249kngy",
+      "attemptCount": 0
+    },
+    {
+      "leadId": "lead-1",
+      "leadName": "Lead",
+      "leadCompany": "Company",
+      "workflowId": "wf-1",
+      "stepIndex": 0,
+      "scheduledTime": "2026-06-03T10:15:31.898Z",
+      "status": "scheduled",
+      "id": "task-iukpsde2j",
+      "attemptCount": 0
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit-1",
+      "userId": "user-admin",
+      "userName": "Priyadarshini",
+      "action": "SYSTEM_INITIALIZED",
+      "details": "Hanexis platform database layers bootstrapped successfully with RBAC settings.",
+      "timestamp": "2026-05-24T06:11:01.642Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "New Positive Lead Response",
+      "message": "Claire Zhang (Synthetix Automations) replied: 'Let's chat. Is next Thursday open?'",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-06-03T05:41:01.642Z"
+    },
+    {
+      "id": "notif-2",
+      "title": "Message Draft Pending Approval",
+      "message": "A personalized pitch for Emilie Laurent is ready for review.",
+      "type": "info",
+      "read": false,
+      "timestamp": "2026-06-03T04:11:01.642Z"
+    },
+    {
+      "id": "notif-3",
+      "title": "Email Delivery Failure (DLQ Alert)",
+      "message": "Outbound dispatch failed for Devon Kemp due to invalid email format.",
+      "type": "error",
+      "read": false,
+      "timestamp": "2026-06-02T06:11:01.642Z"
+    }
+  ],
+  "contents": [
+    {
+      "id": "cnt-fuybnn2w2",
+      "title": "Recruiting Campaign Alpha",
+      "body": "**The era of fragmented automation is officially over.** \n\nMost enterprise teams aren’t suffering from a lack of AI tools. They are suffering from **operational chaos**. \n\nYou’ve deployed LLMs, integrated custom APIs, and automated individual tasks—yet your tech stack still feels like a digital traffic jam. Data silos persist, silent API failures go unnoticed, and your teams are left manually bridging the gaps. \n\nIt’s time to stop simply *automating* tasks and start **orchestrating outcomes.**\n\nIntroducing **Hanexis AI Workflow Orchestration**—the central nervous system your digital ecosystem has been waiting for! ⚡\n\n***\n\n### 🔴 The Architectural Breakthrough Your Business Needs\n\nHanexis AI doesn't just run scripts; it synchronizes your entire operational stack into a flawless, self-optimizing symphony. We are talking about absolute control over your data, your agents, and your execution velocity.\n\nHere is exactly how Hanexis AI redefines what is possible:\n\n*   **Dynamic Agent Synchronization:** Watch your AI agents collaborate in real-time. Hanexis AI manages complex multi-agent handoffs with zero latency, ensuring the right model handles the right task at the exact right microsecond.\n*   **Fault-Tolerant, Self-Healing Pipelines:** No more broken workflows! If an external API lags or an LLM times out, Hanexis AI dynamically reroutes, retries, and resolves bottlenecks instantly without human intervention.\n*   **Unified Control Plane:** Gain total observability. Visualize, deploy, and scale complex, multi-step decision loops from a single, stunningly intuitive dashboard. \n\n***\n\n### 🚀 Massive Velocity. Unprecedented Scale.\n\nImagine your entire operational pipeline running at lightspeed. Customer onboarding, complex financial reporting, supply chain logistics—all executed autonomously, predictably, and with absolute precision. \n\nThis isn't just about saving hours. This is about **compounding your competitive advantage** and scaling your output infinitely without scaling your headcount!\n\nThe future belongs to the orchestrators. \n\n***\n\n### 🔗 Are you ready to witness Hanexis AI in action?\n\nWe are hosting exclusive, high-impact walkthroughs this week to show you exactly how to build and scale your first orchestrator in under 10 minutes. \n\n👉 **[Click here to secure your live demo slot and unlock operational velocity today!]** \n\n#HanexisAI #WorkflowOrchestration #AIOps #EnterpriseAI #IntelligentAutomation #FutureOfWork",
+      "type": "social_post",
+      "platform": "linkedin",
+      "status": "draft",
+      "variables": {
+        "company": "Hanexis AI",
+        "topic": "Workflow Orchestration"
+      },
+      "createdBy": "user-admin",
+      "createdAt": "2026-06-03T07:07:32.893Z",
+      "updatedAt": "2026-06-03T07:07:32.893Z"
+    }
+  ],
+  "contentVersions": [
+    {
+      "id": "ver-lhi7zyf8t",
+      "contentId": "cnt-fuybnn2w2",
+      "body": "Version 2 of recruiting campaign!",
+      "createdBy": "user-admin",
+      "createdAt": "2026-06-03T07:07:33.126Z"
+    }
+  ],
+  "contentAnalytics": [
+    {
+      "id": "can-ypaghbgyy",
+      "contentId": "cnt-pwq26hkz7",
+      "action": "published",
+      "contentType": "social_post",
+      "tokensUsed": 262,
+      "estimatedCost": 0.000039,
+      "createdAt": "2026-06-03T10:15:41.799Z"
+    },
+    {
+      "id": "can-zsph04dqh",
+      "contentId": "cnt-07ohjplf7",
+      "action": "published",
+      "contentType": "social_post",
+      "tokensUsed": 452,
+      "estimatedCost": 0.000068,
+      "createdAt": "2026-06-03T10:13:13.182Z"
+    },
+    {
+      "id": "can-qex30t8sn",
+      "contentId": "cnt-co4vk9e49",
+      "action": "published",
+      "contentType": "social_post",
+      "tokensUsed": 420,
+      "estimatedCost": 0.000063,
+      "createdAt": "2026-06-03T07:12:53.527Z"
+    },
+    {
+      "id": "can-dwayohqqo",
+      "contentId": "cnt-rc9zmsua6",
+      "action": "published",
+      "contentType": "social_post",
+      "tokensUsed": 374,
+      "estimatedCost": 0.000056,
+      "createdAt": "2026-06-03T07:08:39.183Z"
+    }
+  ]
+}

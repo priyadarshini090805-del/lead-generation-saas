@@ -1,0 +1,9 @@
+{
+  "name": "Hanexis",
+  "description": "Enterprise campaign and multichannel AI outreach workspace",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
